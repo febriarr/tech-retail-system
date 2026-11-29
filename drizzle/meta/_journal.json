@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794961907649,
+      "tag": "0000_parallel_punisher",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794961916471,
+      "tag": "0001_member_unique_per_outlet",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795594557974,
+      "tag": "0002_media_and_catalog",
+      "breakpoints": true
+    }
+  ]
+}

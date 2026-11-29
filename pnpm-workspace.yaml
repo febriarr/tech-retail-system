@@ -1,0 +1,6 @@
+allowBuilds:
+  '@swc/core': true
+  esbuild: true
+minimumReleaseAgeExclude:
+  - '@aws-sdk/client-s3@3.1174.0'
+  - '@aws-sdk/s3-request-presigner@3.1174.0'
